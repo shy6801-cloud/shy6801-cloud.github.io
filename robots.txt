@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shy6801-cloud.github.io/sitemap.xml
