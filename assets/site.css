@@ -1,0 +1,220 @@
+  :root {
+    --bg: #f7f5f0;
+    --paper: #fffdf9;
+    --ink: #1f1e1c;
+    --ink-2: #4f4b45;
+    --ink-3: #8a847a;
+    --line: #e2ddd2;
+    --line-2: #cfc8ba;
+    --accent: #3b5a4a;
+    --accent-2: #a2703f;
+    --tint: #ece8df;
+    --bar: #3b5a4a;
+    --bar-soft: #b9c7bd;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font-family: "Noto Sans KR", "Malgun Gothic", sans-serif;
+    font-size: 16px; line-height: 1.8;
+    word-break: keep-all; overflow-wrap: break-word;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 28px; }
+  .serif { font-family: "Noto Serif KR", serif; }
+
+  header.top { position: sticky; top: 0; z-index: 10; background: rgba(247,245,240,.94); backdrop-filter: blur(6px); border-bottom: 1px solid var(--line); }
+  header.top .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+  .brand { text-decoration: none; display: flex; align-items: baseline; gap: 10px; }
+  .brand b { font-family: "Noto Serif KR", serif; font-size: 19px; letter-spacing: -0.01em; }
+  .brand span { font-size: 13px; color: var(--ink-3); }
+  nav.top a { font-size: 14px; color: var(--ink-2); text-decoration: none; margin-left: 26px; }
+  nav.top a:hover { color: var(--ink); }
+  nav.top a.cta { color: var(--paper); background: var(--accent); padding: 7px 14px; border-radius: 2px; }
+
+  /* 첫 화면 */
+  .hero { padding: 84px 0 64px; display: grid; grid-template-columns: 1fr; gap: 56px; align-items: start; }
+  .hero.has-photo { grid-template-columns: 1fr 300px; }
+  .eyebrow { font-size: 14px; color: var(--accent-2); margin: 0 0 22px; letter-spacing: 0.02em; }
+  .hero h1 { font-family: "Noto Serif KR", serif; font-weight: 600; font-size: 40px; line-height: 1.42; letter-spacing: -0.025em; margin: 0 0 26px; max-width: 760px; }
+  .hero .lead { font-size: 17px; color: var(--ink-2); margin: 0; max-width: 640px; }
+  .photo { margin: 0; }
+  .photo img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; background: var(--tint); }
+  .photo figcaption { font-size: 13px; color: var(--ink-3); margin-top: 10px; }
+
+  .figures { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid var(--ink); border-bottom: 1px solid var(--line); }
+  .figures div { padding: 22px 20px 22px 0; }
+  .figures div + div { padding-left: 20px; border-left: 1px solid var(--line); }
+  .figures b { display: block; font-family: "Noto Serif KR", serif; font-weight: 600; font-size: 38px; line-height: 1.15; letter-spacing: -0.02em; }
+  .figures b small { font-size: 18px; font-weight: 500; margin-left: 2px; }
+  .figures span { display: block; font-size: 14px; color: var(--ink-2); margin-top: 6px; }
+  .basis { font-size: 12px; color: var(--ink-3); margin: 12px 0 0; }
+
+  section.block { padding: 88px 0 0; }
+  .sec-head { display: grid; grid-template-columns: 220px 1fr; gap: 40px; margin-bottom: 36px; }
+  .sec-head h2 { font-family: "Noto Serif KR", serif; font-weight: 600; font-size: 26px; line-height: 1.35; margin: 0; letter-spacing: -0.02em; }
+  .sec-head p { margin: 4px 0 0; color: var(--ink-2); max-width: 640px; }
+  .body-col { margin-left: 260px; }
+
+  /* 심사 경력: 분야 */
+  .sectors { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; margin-left: 260px; border-top: 1px solid var(--line-2); }
+  .sectors div { padding: 20px 20px 22px 0; }
+  .sectors div + div { padding-left: 20px; border-left: 1px solid var(--line); }
+  .sectors em { font-style: normal; font-size: 14px; color: var(--ink-3); display: block; }
+  .sectors b { font-family: "Noto Serif KR", serif; font-size: 28px; font-weight: 600; }
+  .sectors span { font-size: 14px; color: var(--ink-2); margin-left: 6px; }
+
+  /* 규격별 막대 */
+  .chart { margin: 48px 0 0 260px; }
+  .chart h3 { font-size: 15px; font-weight: 500; margin: 0 0 16px; color: var(--ink-2); }
+  .bars { list-style: none; margin: 0; padding: 0; }
+  .bars li { display: grid; grid-template-columns: 190px 1fr 64px; align-items: center; gap: 14px; padding: 5px 0; font-size: 14px; }
+  .bars .name { color: var(--ink-2); }
+  .bars .name small { color: var(--ink-3); margin-left: 4px; }
+  .bars .track { height: 12px; background: transparent; position: relative; }
+  .bars .fill { height: 100%; background: var(--bar); }
+  .bars li.soft .fill { background: var(--bar-soft); }
+  .bars .n { text-align: right; font-variant-numeric: tabular-nums; color: var(--ink); }
+  .chart .foot { font-size: 12px; color: var(--ink-3); margin-top: 12px; }
+
+  /* 경력 흐름 */
+  .career { margin: 56px 0 0 260px; }
+  .career h3 { font-size: 15px; font-weight: 500; margin: 0 0 22px; color: var(--ink-2); }
+  .timeline { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); position: relative; }
+  .timeline::before { content: ""; position: absolute; left: 0; right: 0; top: 6px; height: 1px; background: var(--line-2); }
+  .timeline li { position: relative; padding: 26px 16px 0 0; }
+  .timeline li::before { content: ""; position: absolute; left: 0; top: 0; width: 13px; height: 13px; border-radius: 50%; background: var(--bg); border: 2px solid var(--accent); }
+  .timeline li.now::before { background: var(--accent); }
+  .timeline time { font-family: "Noto Serif KR", serif; font-weight: 600; font-size: 17px; display: block; }
+  .timeline p { margin: 4px 0 0; font-size: 14px; color: var(--ink-2); line-height: 1.65; }
+
+  /* 맡기는 일 */
+  .work { margin-left: 260px; border-top: 1px solid var(--line-2); }
+  .work article { display: grid; grid-template-columns: 240px 1fr; gap: 28px; padding: 24px 0; border-bottom: 1px solid var(--line); }
+  .work h3 { font-size: 17px; font-weight: 700; margin: 0; line-height: 1.5; }
+  .work p { margin: 0; color: var(--ink-2); font-size: 15px; }
+
+  /* 일하는 방식 */
+  .way { margin-left: 260px; display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+  .way p { margin: 0 0 16px; color: var(--ink-2); }
+  .way .case { background: var(--paper); border: 1px solid var(--line); padding: 24px 26px; }
+  .way .case h3 { font-size: 13px; font-weight: 500; color: var(--accent-2); margin: 0 0 12px; letter-spacing: 0.02em; }
+  .way .case dl { margin: 0; }
+  .way .case dt { font-weight: 700; font-size: 15px; }
+  .way .case dd { margin: 2px 0 16px; font-size: 14px; color: var(--ink-2); }
+  .way .case dd:last-child { margin-bottom: 0; }
+  .rule { margin: 8px 0 0 260px; padding-top: 18px; border-top: 1px solid var(--line); font-size: 15px; }
+  .rule b { color: var(--accent); font-weight: 700; }
+
+  /* 수행 조직 */
+  .orgs { margin-left: 260px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px 28px; }
+  .orgs h3 { font-size: 13px; font-weight: 500; color: var(--ink-3); margin: 0 0 8px; padding-bottom: 8px; border-bottom: 1px solid var(--line-2); }
+  .orgs ul { list-style: none; margin: 0; padding: 0; font-size: 15px; line-height: 1.95; }
+  .orgs .named { font-weight: 500; }
+  .orgs .named small { display: block; font-weight: 400; font-size: 13px; color: var(--ink-3); line-height: 1.5; margin-bottom: 6px; }
+  .note { margin: 22px 0 0 260px; font-size: 12px; color: var(--ink-3); }
+
+  /* 질문 */
+  .faq { margin-left: 260px; }
+  details { border-bottom: 1px solid var(--line); }
+  details:first-child { border-top: 1px solid var(--line-2); }
+  summary { cursor: pointer; padding: 18px 36px 18px 0; font-weight: 500; list-style: none; position: relative; }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: ""; position: absolute; right: 6px; top: 26px; width: 9px; height: 9px; border-right: 1.5px solid var(--ink-3); border-bottom: 1.5px solid var(--ink-3); transform: rotate(45deg); transition: transform .15s; }
+  details[open] summary::after { transform: rotate(-135deg); top: 30px; }
+  details p { margin: 0 0 20px; color: var(--ink-2); font-size: 15px; max-width: 680px; }
+
+  .news { margin-left: 260px; color: var(--ink-3); font-size: 15px; margin-top: 0; }
+
+  /* 문의 */
+  .contact-band { margin-top: 96px; background: var(--tint); border-top: 1px solid var(--line-2); border-bottom: 1px solid var(--line-2); }
+  .contact { display: grid; grid-template-columns: 1.1fr 1fr; gap: 56px; padding: 72px 0; }
+  .contact h2 { font-family: "Noto Serif KR", serif; font-weight: 600; font-size: 30px; line-height: 1.4; margin: 0 0 16px; letter-spacing: -0.02em; }
+  .contact p { margin: 0 0 26px; color: var(--ink-2); }
+  .btn { display: inline-block; background: var(--accent); color: var(--paper); text-decoration: none; padding: 15px 30px; font-weight: 500; font-size: 16px; border-radius: 2px; }
+  .btn:hover { background: #2e4a3c; }
+  .reach { margin: 0; background: var(--paper); border: 1px solid var(--line); padding: 26px 28px; }
+  .reach dt { font-size: 13px; color: var(--ink-3); }
+  .reach dd { margin: 0 0 16px; font-size: 17px; }
+  .reach dd.phone { font-family: "Noto Serif KR", serif; font-size: 28px; font-weight: 600; letter-spacing: 0.01em; }
+  .reach dd:last-child { margin-bottom: 0; }
+  .reach a { text-decoration: none; }
+
+  footer { padding: 28px 0 44px; font-size: 13px; color: var(--ink-3); }
+  footer p { margin: 2px 0; }
+
+  @media (max-width: 860px) {
+    .sec-head { grid-template-columns: 1fr; gap: 10px; }
+    .body-col, .sectors, .chart, .career, .work, .way, .rule, .orgs, .note, .faq, .news { margin-left: 0; }
+    .hero.has-photo { grid-template-columns: 1fr 220px; }
+  }
+  @media (max-width: 640px) {
+    .wrap { padding: 0 16px; }
+    nav.top a:not(.cta) { display: none; }
+    .brand span { display: none; }
+    .hero, .hero.has-photo { padding: 48px 0 40px; grid-template-columns: 1fr; gap: 28px; }
+    .photo { max-width: 240px; }
+    .hero h1 { font-size: 27px; }
+    .hero .lead { font-size: 16px; }
+    .figures { grid-template-columns: 1fr 1fr; }
+    .figures div, .figures div + div { padding: 18px 12px 18px 0; border-left: 0; }
+    .figures div:nth-child(2n) { padding-left: 16px; border-left: 1px solid var(--line); }
+    .figures div:nth-child(-n+2) { border-bottom: 1px solid var(--line); }
+    .figures b { font-size: 30px; }
+    section.block { padding-top: 64px; }
+    .sec-head h2 { font-size: 23px; }
+    .sectors { grid-template-columns: 1fr; }
+    .sectors div, .sectors div + div { padding: 14px 0; border-left: 0; border-bottom: 1px solid var(--line); }
+    .bars li { grid-template-columns: 112px 1fr 48px; gap: 10px; font-size: 13px; }
+    .bars .name small { display: none; }
+    .timeline { grid-template-columns: 1fr; }
+    .timeline::before { left: 6px; right: auto; top: 6px; bottom: 6px; width: 1px; height: auto; }
+    .timeline li { padding: 0 0 22px 32px; }
+    .timeline li:last-child { padding-bottom: 0; }
+    .work article { grid-template-columns: 1fr; gap: 6px; padding: 18px 0; }
+    .way { grid-template-columns: 1fr; gap: 24px; }
+    .orgs { grid-template-columns: 1fr 1fr; gap: 26px 18px; }
+    .contact { grid-template-columns: 1fr; gap: 28px; padding: 52px 0; }
+    .contact h2 { font-size: 24px; }
+    .reach dd.phone { font-size: 24px; }
+  }
+
+  /* 수행 조직 확장 */
+  .orgs li small { display:block; font-size:13px; color:var(--ink-3); line-height:1.5; margin-bottom:6px; }
+  /* 협력사 평가 */
+  .second { margin-left:260px; display:grid; grid-template-columns:1.15fr 1fr; gap:40px; align-items:start; }
+  .second .big { font-family:"Noto Serif KR",serif; font-size:21px; font-weight:600; line-height:1.55; color:var(--ink); margin:0 0 14px; }
+  .second p { margin:0; color:var(--ink-2); }
+  .mini { font-size:13px; font-weight:500; color:var(--ink-3); margin:0 0 6px; }
+  .second-list { list-style:none; margin:0; padding:0; border-top:1px solid var(--line-2); }
+  .second-list li { padding:12px 0; border-bottom:1px solid var(--line); font-size:14px; color:var(--ink-2); }
+  .second-list b { display:block; font-size:15px; color:var(--ink); font-weight:700; }
+  /* 교육과 자격 */
+  .edu { margin-left:260px; display:grid; grid-template-columns:1fr 1fr; gap:40px; }
+  .edu h3 { font-size:13px; font-weight:500; color:var(--ink-3); margin:0 0 8px; padding-bottom:8px; border-bottom:1px solid var(--line-2); }
+  .edu p { margin:0; color:var(--ink-2); font-size:15px; }
+  @media (max-width:860px){ .second,.edu{ margin-left:0; } }
+  @media (max-width:640px){ .second,.edu{ grid-template-columns:1fr; gap:24px; } .second .big{ font-size:18px; } }
+
+  /* ── 분야별 쪽 공통(2026.12.07 추가) ── */
+  .crumb { font-size:13px; color:var(--ink-3); margin:28px 0 0; }
+  .crumb a { color:var(--ink-3); }
+  .doc { margin-left:260px; max-width:720px; }
+  .doc h3 { font-size:18px; font-weight:700; color:var(--ink); margin:32px 0 10px; }
+  .doc h3:first-child { margin-top:0; }
+  .doc p, .doc li { color:var(--ink-2); font-size:15px; }
+  .doc ul, .doc ol { padding-left:20px; margin:0 0 16px; }
+  .doc table { width:100%; border-collapse:collapse; margin:8px 0 18px; font-size:14px; }
+  .doc th, .doc td { text-align:left; vertical-align:top; padding:9px 10px; border-bottom:1px solid var(--line); }
+  .doc th { font-weight:500; color:var(--ink-3); border-bottom:1px solid var(--line-2); }
+  .doc .src { font-size:13px; color:var(--ink-3); margin:6px 0 20px; }
+  .doc .src a { color:var(--ink-3); }
+  .doc .ask { font-size:14px; margin:4px 0 22px; }
+  .tiles { display:grid; grid-template-columns:repeat(4,1fr); gap:14px; margin-left:260px; }
+  .tiles a { display:block; padding:18px; border:1px solid var(--line-2); background:var(--paper); color:var(--ink); text-decoration:none; }
+  .tiles a b { display:block; font-size:16px; margin-bottom:6px; }
+  .tiles a span { display:block; font-size:13px; line-height:1.6; color:var(--ink-3); }
+  @media (max-width:860px){ .doc,.tiles{ margin-left:0; } .tiles{ grid-template-columns:1fr 1fr; } }
+  @media (max-width:640px){ .tiles{ grid-template-columns:1fr; } .doc table{ font-size:13px; } }

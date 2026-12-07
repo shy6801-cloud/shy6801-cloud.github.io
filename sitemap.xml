@@ -1,7 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://shy6801-cloud.github.io/</loc>
-    <lastmod>2026-12-06</lastmod>
-  </url>
+  <url><loc>https://shy6801-cloud.github.io/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://shy6801-cloud.github.io/public/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://shy6801-cloud.github.io/construction/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://shy6801-cloud.github.io/security/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://shy6801-cloud.github.io/faq/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://shy6801-cloud.github.io/news/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://shy6801-cloud.github.io/news/20261207-disclosure/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://shy6801-cloud.github.io/news/20261207-risk-assessment/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://shy6801-cloud.github.io/news/20261207-pipa/</loc><lastmod>2026-12-07</lastmod></url>
 </urlset>
