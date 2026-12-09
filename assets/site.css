@@ -218,3 +218,19 @@
   .tiles a span { display:block; font-size:13px; line-height:1.6; color:var(--ink-3); }
   @media (max-width:860px){ .doc,.tiles{ margin-left:0; } .tiles{ grid-template-columns:1fr 1fr; } }
   @media (max-width:640px){ .tiles{ grid-template-columns:1fr; } .doc table{ font-size:13px; } }
+
+  /* 2026.12.09 광고 대비 보완 */
+  .hero-act { display:flex; flex-wrap:wrap; gap:10px; margin-top:22px; }
+  .hero-act .btn { margin:0 10px 10px 0; }
+  .hero-act .btn.btn-line { background:transparent; color:var(--accent); border:1px solid var(--accent); }
+  .hero-act .btn.btn-line:hover { background:transparent; color:#2e4a3c; }
+  .privacy-note { font-size:13px; color:var(--ink-3); margin-top:12px; }
+  footer a { color:inherit; }
+  .mbar { display:none; }
+  @media (max-width:640px){
+    .doc table{ display:block; overflow-x:auto; }
+    .mbar { display:flex; position:fixed; left:0; right:0; bottom:0; z-index:50; background:var(--paper); border-top:1px solid #d8d4cc; }
+    .mbar a { flex:1; text-align:center; padding:14px 0; font-weight:500; text-decoration:none; color:var(--accent); }
+    .mbar a + a { background:var(--accent); color:var(--paper); }
+    body { padding-bottom:52px; }
+  }

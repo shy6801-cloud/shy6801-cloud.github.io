@@ -1,6 +1,13 @@
 <!doctype html>
 <html lang="ko">
 <head>
+<!-- Google tag (방문 통계) -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TXS45P26"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>지인컨설팅 유상현 | ISO 경영시스템 구축과 인증 준비</title>
@@ -224,15 +231,31 @@
   @media (max-width:860px){ .tiles{ margin-left:0; grid-template-columns:1fr 1fr; } }
   @media (max-width:640px){ .tiles{ grid-template-columns:1fr; } }
   @media (max-width:640px){ .second,.edu{ grid-template-columns:1fr; gap:24px; } .second .big{ font-size:18px; } }
+/* 2026.12.09 광고 대비 보완 */
+  .hero-act { display:flex; flex-wrap:wrap; gap:10px; margin-top:22px; }
+  .hero-act .btn { margin:0 10px 10px 0; }
+  .hero-act .btn.btn-line { background:transparent; color:var(--accent); border:1px solid var(--accent); }
+  .hero-act .btn.btn-line:hover { background:transparent; color:#2e4a3c; }
+  .privacy-note { font-size:13px; color:var(--ink-3); margin-top:12px; }
+  footer a { color:inherit; }
+  .mbar { display:none; }
+  @media (max-width:640px){
+    .doc table{ display:block; overflow-x:auto; }
+    .mbar { display:flex; position:fixed; left:0; right:0; bottom:0; z-index:50; background:var(--paper); border-top:1px solid #d8d4cc; }
+    .mbar a { flex:1; text-align:center; padding:14px 0; font-weight:500; text-decoration:none; color:var(--accent); }
+    .mbar a + a { background:var(--accent); color:var(--paper); }
+    body { padding-bottom:52px; }
+  }
 </style>
 </head>
 <body>
 
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="#"><b>지인컨설팅</b><span>대표 유상현</span></a>
+    <a class="brand" href="/"><b>지인컨설팅</b><span>대표 유상현</span></a>
     <nav class="top">
       <a href="/public/">공공기관</a>
+      <a href="/asset/">자산경영</a>
       <a href="/construction/">건설 안전보건</a>
       <a href="/security/">정보보안</a>
       <a href="/faq/">자주 묻는 질문</a>
@@ -249,6 +272,7 @@
         <p class="eyebrow">ISO 인증심사 · 경영시스템 구축 컨설팅 · 충북 청주</p>
         <h1>공공기관, 금융, 대기업을 심사해 온 경험으로 ISO 구축과 인증 준비를 맡습니다.</h1>
         <p class="lead">2010년부터 500여 개 조직을 2,000여 건 심사했습니다. 공기업과 금융지주, 국적 항공사와 정유사, 식품과 화장품 제조사까지 업종을 가리지 않고 들어갔습니다. 컨설팅은 첫 상담부터 문서 작업, 심사 전 점검까지 제가 직접 합니다.</p>
+        <p class="hero-act"><a class="btn" href="#contact">문의하기</a><a class="btn btn-line" href="tel:01044691225">전화 010-4469-1225</a></p>
       </div>
       <!-- 대표 사진: 같은 폴더에 photo.jpg 를 두면 보이고, 없으면 이 칸은 저절로 빠진다 -->
       <figure class="photo">
@@ -378,7 +402,7 @@
           <ul>
             <li class="named">경기교통공사<small>부패방지 2025년판 전환, 규범준수 구축</small></li>
             <li class="named">한국노인인력개발원<small>환경, 안전보건 신규 인증</small></li>
-            <li>○○도시공사, ○○관광공사, ○○시설관리공단</li>
+            <li>도시공사, 관광공사, 시설관리공단</li>
           </ul>
         </div>
         <div>
@@ -534,6 +558,7 @@
           <h2>문의</h2>
           <p>양식, 전화, 메일 어느 쪽으로 연락 주셔도 됩니다. 양식에 기관명, 관심 규격, 궁금한 점을 남기시면 적어 주신 메일로 답변드립니다.</p>
           <a class="btn" id="form-link" href="https://docs.google.com/forms/d/e/1FAIpQLSfyng_CyEcgabNTtH0pwyWgC1coC0Fe6O_xRB9rSK2kY36yeQ/viewform" target="_blank" rel="noopener">문의 양식 열기</a>
+          <p class="privacy-note">양식으로 받는 정보는 기관명, 관심 규격, 문의 내용, 답변받을 메일 주소이며 답변에만 씁니다. <a href="/privacy/">개인정보 처리방침</a></p>
         </div>
         <dl class="reach">
           <dt>전화</dt><dd class="phone"><a href="tel:01044691225">010-4469-1225</a></dd>
@@ -547,9 +572,12 @@
 
 <footer>
   <div class="wrap">
-    <p>지인컨설팅 대표 유상현 · 충북 청주시 무심서로 665, 1층 · 충북대학교 생물학전공(이학사)</p>
+    <p>지인컨설팅 · 대표 유상현 · 충북 청주시 무심서로 665, 1층 · 전화 <a href="tel:01044691225">010-4469-1225</a> · 메일 <a href="mailto:shy6801@hanmail.net">shy6801@hanmail.net</a></p>
+    <!-- 사업자등록번호: 대표 확인 뒤 이 줄에 넣는다 -->
+    <p><a href="/privacy/">개인정보 처리방침</a></p>
   </div>
 </footer>
 
+<div class="mbar"><a href="tel:01044691225">전화 걸기</a><a href="#contact">문의하기</a></div>
 </body>
 </html>
