@@ -234,3 +234,25 @@
     .mbar a + a { background:var(--accent); color:var(--paper); }
     body { padding-bottom:52px; }
   }
+
+  /* 2026.12.09 큰 분류 메뉴 */
+  nav.top { display:flex; align-items:center; }
+  nav.top .dd { position:relative; display:inline-flex; align-items:center; height:64px; }
+  nav.top .dd .menu { display:none; position:absolute; left:14px; top:56px; min-width:190px; background:var(--paper); border:1px solid var(--line-2); padding:8px 0; z-index:20; }
+  nav.top .dd:hover .menu, nav.top .dd:focus-within .menu { display:block; }
+  nav.top .dd .menu a { display:block; margin:0; padding:7px 18px; white-space:nowrap; }
+  nav.top .dd .menu a:hover { background:var(--tint); }
+  .tiles > div { display:block; padding:18px; border:1px solid var(--line-2); background:var(--paper); }
+  .tiles > div b { display:block; font-size:16px; margin-bottom:6px; }
+  .tiles > div span { display:block; font-size:13px; line-height:1.6; color:var(--ink-3); }
+  @media (max-width:640px){
+    header.top .wrap { gap:10px; }
+    header.top .wrap { min-width:0; }
+    .brand { flex-shrink:0; }
+    .brand span { display:none; }
+    nav.top { overflow-x:auto; white-space:nowrap; min-width:0; flex:1 1 0; width:0; justify-content:flex-start; scrollbar-width:none; }
+    nav.top a:not(.cta) { display:inline; margin-left:14px; }
+    nav.top a.cta { display:none; }
+    nav.top .dd { height:auto; }
+    nav.top .dd .menu { display:none !important; }
+  }
