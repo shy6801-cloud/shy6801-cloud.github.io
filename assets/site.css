@@ -256,3 +256,9 @@
     nav.top .dd { height:auto; }
     nav.top .dd .menu { display:none !important; }
   }
+
+  /* 2026.12.09 카카오톡 상담 */
+  .btn.btn-kakao { background:#FEE500; color:#191919; margin-left:8px; }
+  .btn.btn-kakao:hover { background:#f2d900; }
+  .hero-act .btn.btn-kakao { margin-left:0; }
+  .mbar a.kakao { background:#FEE500; color:#191919; }
