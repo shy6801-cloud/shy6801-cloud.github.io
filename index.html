@@ -286,7 +286,8 @@
 <header class="top">
   <div class="wrap">
     <a class="brand" href="/"><b>지인컨설팅</b><span>대표 유상현</span></a>
-    <nav class="top">
+    <button class="mbtn" type="button" aria-expanded="false" onclick="var n=this.nextElementSibling;this.setAttribute('aria-expanded',n.classList.toggle('open'))">메뉴</button>
+    <nav class="top" onclick="if(event.target.tagName==='A'){this.classList.remove('open');this.previousElementSibling.setAttribute('aria-expanded','false')}">
       <span class="dd"><a href="/iso/">ISO 인증</a><span class="menu"><a href="/iso/#quality">품질·고객</a><a href="/iso/#env">환경·에너지</a><a href="/iso/#safety">안전보건</a><a href="/iso/#ethics">부패방지·규범준수</a><a href="/iso/#info">정보·기록</a><a href="/iso/#facility">시설·자산·연속성</a><a href="/iso/#sustain">지속가능경영</a><a href="/audit/">심사 절차·심사일수</a></span></span>
       <a href="/public/">공공기관</a>
       <a href="/#orgs">실적</a>
@@ -305,6 +306,7 @@
         <h1>공공기관, 금융, 대기업을 심사해 온 경험으로 ISO 구축과 인증 준비를 맡습니다.</h1>
         <p class="lead">2010년부터 500여 개 기관과 기업을 2,000여 건 심사했습니다. 공기업과 금융지주, 국적 항공사와 정유사, 식품과 화장품 제조사까지 여러 업종을 심사했습니다. 컨설팅은 첫 상담부터 문서 작업, 심사 전 점검까지 제가 직접 합니다.</p>
         <p class="hero-act"><a class="btn" href="#contact">문의하기</a><a class="btn btn-line" href="tel:01044691225">전화 010-4469-1225</a><a class="btn btn-kakao" href="https://pf.kakao.com/_cuxfxmX/chat" target="_blank" rel="noopener">카카오톡 상담</a></p>
+        <p class="stds">맡는 규격: <a href="/iso/9001/">ISO 9001</a> · <a href="/iso/14001/">ISO 14001</a> · <a href="/iso/45001/">ISO 45001</a> · <a href="/iso/37001/">ISO 37001</a> · <a href="/iso/37301/">ISO 37301</a> · <a href="/iso/27001/">ISO 27001</a></p>
       </div>
       <!-- 대표 사진: 같은 폴더에 photo.jpg 를 두면 보이고, 없으면 이 칸은 저절로 빠진다 -->
       <figure class="photo">

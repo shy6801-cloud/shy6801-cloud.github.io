@@ -31,7 +31,8 @@
 <header class="top">
   <div class="wrap">
     <a class="brand" href="/"><b>지인컨설팅</b><span>대표 유상현</span></a>
-    <nav class="top">
+    <button class="mbtn" type="button" aria-expanded="false" onclick="var n=this.nextElementSibling;this.setAttribute('aria-expanded',n.classList.toggle('open'))">메뉴</button>
+    <nav class="top" onclick="if(event.target.tagName==='A'){this.classList.remove('open');this.previousElementSibling.setAttribute('aria-expanded','false')}">
       <span class="dd"><a href="/iso/">ISO 인증</a><span class="menu"><a href="/iso/#quality">품질·고객</a><a href="/iso/#env">환경·에너지</a><a href="/iso/#safety">안전보건</a><a href="/iso/#ethics">부패방지·규범준수</a><a href="/iso/#info">정보·기록</a><a href="/iso/#facility">시설·자산·연속성</a><a href="/iso/#sustain">지속가능경영</a><a href="/audit/">심사 절차·심사일수</a></span></span>
       <a href="/public/">공공기관</a>
       <a href="/#orgs">실적</a>
