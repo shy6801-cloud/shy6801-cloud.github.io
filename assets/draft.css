@@ -73,3 +73,5 @@
 }
 .stds{ font-size:14px; color:var(--ink-2); margin:14px 0 0; }
 .stds a{ color:var(--ink); white-space:nowrap; }
+
+.stds{ max-width:760px; line-height:2; }
