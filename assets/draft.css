@@ -75,3 +75,21 @@
 .stds a{ color:var(--ink); white-space:nowrap; }
 
 .stds{ max-width:760px; line-height:2; }
+
+/* 인증심사 신청 */
+.apply-band{ padding-top:24px; padding-bottom:40px; }
+.apply-box{ background:#2f4a3d; color:#fff; padding:48px 44px; border-radius:4px; }
+.apply-box h2{ color:#fff; font-size:32px; margin:0 0 10px; }
+.apply-sub{ color:#d9e2dc; font-size:17px; margin:0 0 30px; }
+.apply-steps{ list-style:none; margin:0 0 30px; padding:0; display:grid; grid-template-columns:repeat(4,1fr); gap:12px; }
+.apply-steps li{ background:#fffdf8; color:#22211f; border-radius:3px; padding:20px 18px; display:flex; flex-direction:column; gap:6px; }
+.apply-steps i{ font-style:normal; font-size:13px; letter-spacing:.08em; color:#8a6a3f; }
+.apply-steps b{ font-size:19px; }
+.apply-steps span{ font-size:14px; color:#5b5955; line-height:1.55; }
+.apply-act{ display:flex; gap:12px; flex-wrap:wrap; margin:0; }
+.apply-act a{ display:inline-block; padding:16px 34px; font-size:17px; font-weight:600; border-radius:3px; text-decoration:none; }
+.apply-btn{ background:#fee500; color:#1d1d1b !important; }
+.apply-tel{ border:1px solid #9fb3a7; color:#fff !important; }
+.apply-note{ font-size:13px; color:#b9c8be; margin:20px 0 0; }
+@media (max-width:860px){ .apply-steps{ grid-template-columns:1fr 1fr; } }
+@media (max-width:640px){ .apply-box{ padding:32px 20px; } .apply-box h2{ font-size:25px; } .apply-steps{ grid-template-columns:1fr; gap:8px; } .apply-steps li{ padding:14px 16px; } .apply-act a{ width:100%; box-sizing:border-box; text-align:center; } }
