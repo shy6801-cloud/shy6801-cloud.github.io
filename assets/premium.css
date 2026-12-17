@@ -223,3 +223,9 @@ footer.site .f-links { text-align: right; white-space: nowrap; }
   .inq .send button { width: 100%; }
   header.top .mbtn { border-radius: 0; font-weight: 600; }
 }
+
+/* 문의 쪽 알림 띠(화면 아래 고정) */
+.toast { position: fixed; left: 50%; bottom: 24px; transform: translate(-50%, 140%); max-width: calc(100% - 32px); width: 560px; padding: 16px 20px; font-size: 15px; font-weight: 600; text-align: center; color: #fff; background: var(--accent); box-shadow: 0 12px 30px rgba(0,0,0,.18); z-index: 200; opacity: 0; transition: transform .25s, opacity .25s; pointer-events: none; }
+.toast.err { background: #9a2d22; }
+.toast.show { transform: translate(-50%, 0); opacity: 1; }
+@media (max-width: 640px) { .toast { bottom: 64px; } }
