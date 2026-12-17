@@ -177,6 +177,12 @@ footer.site .f-links { text-align: right; white-space: nowrap; }
 .inq .msg { grid-column: 1 / -1; display: none; padding: 18px 20px; font-size: 15px; }
 .inq .msg.ok { display: block; background: #e8f1ec; color: var(--accent); font-weight: 600; }
 .inq .msg.err { display: block; background: #fbecea; color: #9a2d22; }
+.inq [hidden] { display: none !important; }
+.inq .bad { border-color: #d4483b !important; box-shadow: 0 0 0 3px rgba(212,72,59,.12); }
+.inq .agree label.bad { box-shadow: none; color: #9a2d22; }
+.inq .done { border: 1px solid var(--accent); border-top: 4px solid var(--accent); background: #eef5f1; padding: 40px 36px; text-align: center; }
+.inq .done b { display: block; font-size: 24px; font-weight: 800; color: var(--accent); margin-bottom: 8px; }
+.inq .done p { margin: 0; color: var(--ink-2); }
 .inq .alt { grid-column: 1 / -1; text-align: center; font-size: 14px; color: var(--ink-3); margin: 0; }
 .inq .alt a { color: var(--ink-2); }
 .inq-side { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 64px; }
