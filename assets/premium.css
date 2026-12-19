@@ -143,6 +143,10 @@ footer.site .f-brand { color: #fff; font-size: 18px; font-weight: 800; display: 
 footer.site .f-brand::before { content: "지"; display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; background: #fff; color: var(--accent); font-size: 15px; font-weight: 800; }
 footer.site p { margin: 3px 0; }
 footer.site .f-links { text-align: right; white-space: nowrap; }
+footer.site .f-partner { display: flex; align-items: baseline; gap: 18px; padding: 22px 0; border-bottom: 1px solid rgba(255,255,255,.14); }
+footer.site .f-partner em { font-style: normal; font-size: 13px; color: rgba(255,255,255,.55); }
+footer.site .f-partner a { color: #fff; font-size: 15px; font-weight: 600; }
+footer.site .f-partner a span { margin-left: 12px; font-size: 13px; font-weight: 400; color: rgba(255,255,255,.62); }
 
 /* 문의 쪽 양식 */
 .inq { padding: 72px 0 40px; }
@@ -216,6 +220,8 @@ footer.site .f-links { text-align: right; white-space: nowrap; }
   footer.site { padding: 44px 0 90px; }
   footer.site .f-call a.tel { font-size: 34px; }
   footer.site .f-bot { flex-direction: column; align-items: flex-start; }
+  footer.site .f-partner { flex-direction: column; gap: 6px; align-items: flex-start; }
+  footer.site .f-partner a span { display: block; margin: 4px 0 0; }
   footer.site .f-links { text-align: left; }
   .inq form { grid-template-columns: 1fr; }
   .inq-head h2 { font-size: 26px; }
