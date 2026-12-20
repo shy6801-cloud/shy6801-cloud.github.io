@@ -250,3 +250,7 @@ footer.site .f-partner .fp-link:hover { background: rgba(255,255,255,.1); }
   footer.site .f-partner { flex-direction: column; align-items: flex-start; gap: 12px; }
   footer.site .f-partner .fp-label { border-right: 0; padding-right: 0; }
 }
+
+footer.site .f-partner .fp-logo { display: block; flex: none; }
+footer.site .f-partner .fp-logo img { display: block; width: 112px; height: auto; }
+footer.site .f-partner .fp-body small { display: block; margin-top: 8px; font-size: 11.5px; line-height: 1.6; color: rgba(255,255,255,.5); }
