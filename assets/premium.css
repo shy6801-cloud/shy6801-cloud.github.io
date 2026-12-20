@@ -235,3 +235,18 @@ footer.site .f-partner a span { margin-left: 12px; font-size: 13px; font-weight:
 .toast.err { background: #9a2d22; }
 .toast.show { transform: translate(-50%, 0); opacity: 1; }
 @media (max-width: 640px) { .toast { bottom: 64px; } }
+
+/* 파트너사 */
+footer.site .f-partner { display: flex; align-items: center; gap: 28px; padding: 26px 0; border-bottom: 1px solid rgba(255,255,255,.14); }
+footer.site .f-partner .fp-label { min-width: 96px; padding-right: 28px; border-right: 1px solid rgba(255,255,255,.18); }
+footer.site .f-partner .fp-label em { display: block; font-style: normal; font-size: 11px; letter-spacing: .12em; color: #d9b45a; }
+footer.site .f-partner .fp-label b { display: block; margin-top: 4px; font-size: 17px; color: #fff; }
+footer.site .f-partner .fp-body { flex: 1; }
+footer.site .f-partner .fp-body strong { display: block; font-size: 16px; color: #fff; }
+footer.site .f-partner .fp-body span { display: block; margin-top: 4px; font-size: 13px; color: rgba(255,255,255,.62); }
+footer.site .f-partner .fp-link { padding: 9px 16px; border: 1px solid rgba(255,255,255,.4); color: #fff; font-size: 13px; white-space: nowrap; }
+footer.site .f-partner .fp-link:hover { background: rgba(255,255,255,.1); }
+@media (max-width: 720px) {
+  footer.site .f-partner { flex-direction: column; align-items: flex-start; gap: 12px; }
+  footer.site .f-partner .fp-label { border-right: 0; padding-right: 0; }
+}
