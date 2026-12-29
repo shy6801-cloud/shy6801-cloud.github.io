@@ -329,3 +329,20 @@ html { scroll-padding-top: 96px; }
 @media (max-width: 860px) { .inq .more-grid { grid-template-columns: 1fr 1fr; } .org-row { grid-template-columns: 1fr; border-top: 0; padding-top: 0; } .org-row > div::before { display: none; } .org-stem { display: none; } .org-top { width: auto; margin-bottom: 16px; } }
 @media (max-width: 640px) { .inq form { grid-template-columns: 1fr; } .inq .more-grid { grid-template-columns: 1fr; padding: 4px 14px 20px; } .org-side, .lic { grid-template-columns: 1fr; } .hist > li { grid-template-columns: 84px 1fr; padding: 20px 0; } .hist .y { font-size: 24px; } .loc { grid-template-columns: 84px 1fr; } }
 /* === 개편 261229 끝 === */
+
+#standards .sg-head { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; margin-bottom: 26px; }
+#standards .sg-head h2 { margin: 0; }
+#standards .sg-head a { font-size: 14px; font-weight: 600; color: var(--accent); white-space: nowrap; }
+#standards .sg { display: grid; grid-template-columns: repeat(5, 1fr); border-top: 1px solid var(--line); border-left: 1px solid var(--line); }
+#standards .sg a { display: flex; align-items: center; gap: 14px; padding: 26px 18px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); color: var(--ink); text-decoration: none; }
+#standards .sg a:hover { background: var(--tint); }
+#standards .sg svg { flex: none; width: 30px; height: 30px; fill: none; stroke: var(--accent); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+#standards .sg b { display: block; font-size: 16px; white-space: nowrap; }
+#standards .sg em { display: block; margin-top: 2px; font-style: normal; font-size: 13.5px; opacity: .7; }
+#standards .sg-rest { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 20px; margin-top: 18px; font-size: 13.5px; }
+#standards .sg-rest b { font-size: 13.5px; }
+#standards .sg-rest a { color: var(--ink); text-decoration: none; }
+#standards .sg-rest a:hover { text-decoration: underline; }
+#standards .sg-rest em { font-style: normal; opacity: .6; }
+@media (max-width: 980px) { #standards .sg { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 640px) { #standards .sg { grid-template-columns: repeat(2, 1fr); } #standards .sg a { padding: 18px 12px; gap: 10px; } #standards .sg svg { width: 26px; height: 26px; } }
