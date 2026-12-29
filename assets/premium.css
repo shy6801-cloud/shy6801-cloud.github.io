@@ -189,7 +189,7 @@ footer.site .f-partner a span { margin-left: 12px; font-size: 13px; font-weight:
 .inq .done p { margin: 0; color: var(--ink-2); }
 .inq .alt { grid-column: 1 / -1; text-align: center; font-size: 14px; color: var(--ink-3); margin: 0; }
 .inq .alt a { color: var(--ink-2); }
-.inq-side { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 64px; }
+.inq-side { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-top: 64px; }
 .inq-side div { border: 1px solid var(--line); padding: 26px 26px 24px; }
 .inq-side em { display: block; font-style: normal; font-size: 13px; color: var(--ink-3); margin-bottom: 6px; }
 .inq-side b { font-size: 20px; font-weight: 800; color: var(--ink); }
