@@ -5,13 +5,13 @@
   --ink: #16212e;
   --ink-2: #405163;
   --ink-3: #536579;
-  --line: #dbe3ec;
-  --line-2: #c3d0dc;
-  --accent: #142a46;
-  --accent-deep: #0d1e34;
-  --accent-2: #007c78;
-  --accent-on-dark: #80ddd2;
-  --tint: #f4f7fa;
+  --line: #e2ddd2;
+  --line-2: #d7cdbd;
+  --accent: #172d40;
+  --accent-deep: #10212f;
+  --accent-2: #76562e;
+  --accent-on-dark: #e4c48f;
+  --tint: #f6f3ec;
   --bar: var(--accent);
   --bar-soft: #859bb4;
   --light-text: #dbe5ef;
@@ -662,8 +662,10 @@ footer.site .f-links a:hover {
 @media (max-width: 640px) { .hero h1 { font-size: 1.75rem !important; } .hero-act a[href^="tel:"] { flex: 1 1 100% !important; grid-column: 1 / -1; white-space: nowrap; } .hero-act .btn-kakao { grid-column: 1 / -1; flex: 1 1 100% !important; } }
 
 /* 안쪽 쪽 상단 띠도 같은 색으로 */
-body.sub main > .wrap:first-child { border-image: linear-gradient(115deg, var(--accent-deep) 0%, var(--accent) 60%, #1d3b5e 100%) fill 0 // 0 100vmax; }
+body.sub main > .wrap:first-child { border-image: linear-gradient(115deg, var(--accent-deep) 0%, var(--accent) 60%, #24435c 100%) fill 0 // 0 100vmax; }
 body.sub main > .wrap:first-child .eyebrow { color: var(--accent-on-dark); }
 /* 긴 절 제목이 좁은 칸에서 잘게 꺾이지 않게 */
 .sec-head h2 { word-break: keep-all; }
 @media (min-width: 981px) { body.sub .sec-head h2 { font-size: 1.6rem; line-height: 1.4; } }
+
+.hero h1, .sec-head h2 { font-family: "Noto Serif KR", "Batang", serif; letter-spacing: -0.01em; }
