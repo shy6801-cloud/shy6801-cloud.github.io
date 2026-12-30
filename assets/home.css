@@ -227,3 +227,31 @@ main.home-a section { margin: 0; }
 main.home-a h1, main.home-a h2 { font-family: var(--serif); word-break: keep-all; }
 main.home-a #standards { padding: 56px 0 60px; }
 main.home-a #standards .sg svg { stroke: #76562e; }
+
+/* 신청두갈래 시작 */
+main.home-a .a-gate { background: var(--paper); padding-bottom: clamp(2.25rem, 4.4vw, 3.5rem); }
+main.home-a .a-gate-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(1rem, 2vw, 1.5rem); }
+main.home-a .a-gate-item { display: flex; flex-direction: column; padding: clamp(1.35rem, 2.8vw, 2.25rem); background: #fff; border: 1px solid var(--warm-line); border-top: 4px solid var(--ink); }
+main.home-a .a-gate-audit { border-top-color: var(--accent); }
+main.home-a .a-gate-item h2 { font-size: clamp(1.5rem, 2.5vw, 2rem); }
+main.home-a .a-gate-lead { margin-top: .55rem; color: var(--muted); font-size: 1rem; }
+main.home-a .a-gate-steps { margin: 1.25rem 0 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
+main.home-a .a-gate-steps li { display: grid; grid-template-columns: 1.9rem minmax(0, 8.6rem) minmax(0, 1fr); align-items: baseline; gap: .25rem .5rem; padding: .56rem 0; border-bottom: 1px solid var(--line); }
+main.home-a .a-gate-steps i { color: var(--accent); font: 600 .95rem/1.4 var(--serif); }
+main.home-a .a-gate-steps b { font-size: .98rem; }
+main.home-a .a-gate-steps span { color: var(--muted); font-size: .89rem; }
+main.home-a .a-gate-need { margin: 1.1rem 0 1.35rem; font-size: .92rem; color: var(--muted); }
+main.home-a .a-gate-need b { margin-inline-end: .6rem; color: var(--ink); }
+main.home-a .a-gate-act { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem 1.25rem; }
+main.home-a .a-gate-act .a-button { min-inline-size: 11.5rem; min-block-size: 50px; font-size: 1rem; }
+main.home-a .a-gate-audit .a-button { background: var(--accent); }
+main.home-a .a-gate-audit .a-button:hover { background: #5f4524; }
+main.home-a .a-gate-note { margin-top: .9rem; color: var(--muted); font-size: .86rem; }
+@media (max-width: 620px) {
+main.home-a .a-gate-grid { grid-template-columns: minmax(0, 1fr); }
+main.home-a .a-gate-steps li { grid-template-columns: 1.7rem minmax(0, 7.4rem) minmax(0, 1fr); padding: .48rem 0; }
+main.home-a .a-gate-act .a-button { inline-size: 100%; }
+}
+main.home-a .a-button-aud { color: #fff; background: var(--accent); }
+main.home-a .a-button-aud:hover { background: #5f4524; }
+/* 신청두갈래 끝 */

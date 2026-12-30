@@ -220,3 +220,11 @@ main.home-a .a-contact-layout .a-actions { margin-top: 0; }
   main.home-a .a-contact-mail { display: flex; gap: .75rem; align-items: baseline; padding-top: .85rem; border-top: 1px solid var(--warm-line); }
   main.home-a .a-contact-mail dd { margin: 0; }
 }
+
+/* 신청두갈래 시작 */
+nav.top a.cta-aud, .mbar a.aud, .fab a.aud { background: var(--accent-2); color: #fff; }
+nav.top a.cta-aud:hover, .fab a.aud:hover { background: #5f4524; color: #fff; }
+@media (min-width: 861px) { nav.top .dd:hover .menu-wide, nav.top .dd:focus-within .menu-wide { display: grid; grid-template-columns: auto auto; grid-template-rows: repeat(7, auto); grid-auto-flow: column; } }
+@media (min-width: 861px) { nav.top a.cta-aud { margin-left: -12px; } }
+@media (min-width: 861px) and (max-width: 1080px) { nav.top { gap: 12px; } nav.top a.cta { padding-inline: 10px; } nav.top a.cta-aud { margin-left: -6px; } .brand span { display: none; } }
+/* 신청두갈래 끝 */
