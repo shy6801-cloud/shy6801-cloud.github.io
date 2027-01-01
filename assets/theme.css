@@ -669,3 +669,8 @@ body.sub main > .wrap:first-child .eyebrow { color: var(--accent-on-dark); }
 @media (min-width: 981px) { body.sub .sec-head h2 { font-size: 1.6rem; line-height: 1.4; } }
 
 .hero h1, .sec-head h2 { font-family: "Noto Serif KR", "Batang", serif; letter-spacing: -0.01em; }
+
+/* 2027.01.01 규격 쪽 심사 건수, 문의 안내 */
+.exp-line { margin: 10px 0 0; font-size: .93rem; color: #76562e; }
+.exp-line a, main .hero .exp-line a { margin-left: 6px; color: #172d40 !important; text-decoration: underline; text-underline-offset: 3px; }
+.faq-end { margin-top: 14px; font-size: .93rem; }
